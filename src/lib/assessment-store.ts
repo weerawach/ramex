@@ -207,8 +207,8 @@ const MOCK: Omit<ProjectRecord, "id" | "createdAt" | "weights">[] = [
     status: "watch",
     statusLabel: "WATCHLIST / DEPRIORITIZE",
     alerts: [
-      "Soft Gate — Data Prep Warning",
-      "Soft Gate — Integration Risk",
+      "Soft Gate — Data Preparation Warning",
+      "Soft Gate — Integration Bottleneck Alert",
     ],
   },
   {
@@ -230,8 +230,8 @@ const MOCK: Omit<ProjectRecord, "id" | "createdAt" | "weights">[] = [
       humanOversight: 4,
     },
     composite: 4.0,
-    status: "conditional",
-    statusLabel: "CONDITIONAL GO",
+    status: "top",
+    statusLabel: "TOP PRIORITY",
     alerts: [],
   },
   {
@@ -257,7 +257,7 @@ const MOCK: Omit<ProjectRecord, "id" | "createdAt" | "weights">[] = [
     statusLabel: "REJECTED / HIGH RISK",
     alerts: [
       "Hard Gate — Governance, Privacy & Legal",
-      "Soft Gate — Oversight Gap",
+      "Soft Gate — Oversight Gap Alert",
     ],
   },
 ];
